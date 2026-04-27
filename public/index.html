@@ -1314,7 +1314,7 @@ Le "promo" devono essere empty string o "NomeSupermercato –XX%" solo per 3-4 p
 Ogni "piatto" deve essere un piatto italiano reale con nome specifico (es. "Pasta e fagioli alla veneta", non "pasta con legumi").`;
 
   try {
-    const resp = await fetch('/api', {
+    const resp = await fetch('/.netlify/functions/api', {
       method:'POST',
       headers:{'Content-Type':'application/json'},
       body: JSON.stringify({
@@ -1592,7 +1592,7 @@ Solo ingredienti di stagione.
 Rispondi SOLO con JSON valido: {"antipasto":"...","primo":"...","secondo":"...","contorno":"...","dolce":"..."}
 Metti stringa vuota "" per le portate non richieste.`;
 
-    const resp = await fetch('/api', {
+    const resp = await fetch('/.netlify/functions/api', {
       method:'POST',
       headers:{'Content-Type':'application/json'},
       body: JSON.stringify({
